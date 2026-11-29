@@ -30,21 +30,48 @@ export default function Home() {
 
       gsap.set('.hero-word', { opacity: 0, y: 20 })
       gsap.set('.hero-subtext', { opacity: 0, y: 20 })
-      gsap.set('.logo-b', { filter: 'blur(8px)', scale: 1.15 })
+      gsap.set('.logo-b', { filter: 'blur(8px)', scale: 1.15, opacity: 0 })
 
       const tl = gsap.timeline({ defaults: { ease: 'power3.out' } })
 
-      tl.to('.logo-a', { opacity: 0, scale: 1.15, filter: 'blur(8px)', duration: 2 }, 0.2)
-      tl.to('.logo-b', { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 2 }, 0.2)
+      tl.to('.logo-a', {
+        keyframes: [
+          { filter: 'blur(8px)', duration: 0.5, ease: 'power2.in' },
+          { opacity: 0, scale: 1.15, filter: 'blur(0px)', duration: 1.5, ease: 'power2.out' }
+        ]
+      }, 0.2)
+      tl.to('.logo-b', {
+        keyframes: [
+          { filter: 'blur(0px)', duration: 0.5, ease: 'power2.out' },
+          { opacity: 1, scale: 1, duration: 1.5, ease: 'power2.inOut' }
+        ]
+      }, 0.2)
       tl.from('.hero-word', { opacity: 0, y: 20, stagger: 0.04, duration: 0.45 }, 0.5)
-      tl.to('.hero-subtext', { opacity: 1, y: 0, duration: 0.5 }, 1)
+      tl.to('.hero-subtext', { opacity: 1, y: 0, duration: 0.5 }, 2)
 
-      gsap.to('.logo-a', { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 2, repeat: -1, yoyo: true, ease: 'power2.inOut', delay: 1.5 })
-      gsap.to('.logo-b', { opacity: 0, scale: 1.15, filter: 'blur(8px)', duration: 2, repeat: -1, yoyo: true, ease: 'power2.inOut', delay: 1.5 })
-
-      gsap.utils.toArray<HTMLElement>('.reveal').forEach((el) => {
-        gsap.from(el, { opacity: 0, y: 30, duration: 0.8, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 85%' } })
+      gsap.to('.logo-a', {
+        keyframes: [
+          { filter: 'blur(8px)', duration: 0.5, ease: 'power2.in' },
+          { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 1.5, ease: 'power2.out' }
+        ],
+        duration: 2,
+        repeat: -1,
+        yoyo: true,
+        ease: 'power2.inOut',
+        delay: 1.5
       })
+      gsap.to('.logo-b', {
+        keyframes: [
+          { filter: 'blur(0px)', duration: 0.5, ease: 'power2.out' },
+          { opacity: 0, scale: 1.15, filter: 'blur(8px)', duration: 1.5, ease: 'power2.inOut' }
+        ],
+        duration: 2,
+        repeat: -1,
+        yoyo: true,
+        ease: 'power2.inOut',
+        delay: 1.5
+      })
+
       ScrollTrigger.batch('.card', {
         onEnter: (batch) => gsap.to(batch, { opacity: 1, scale: 1, y: 0, stagger: 0.12, duration: 0.6, ease: 'power3.out', overwrite: true }),
         start: 'top 88%',
@@ -69,7 +96,7 @@ export default function Home() {
 
       <OnlinePresenceDiagram />
 
-      <section className="bg-[#141416] py-16 text-center reveal">
+      <section className="bg-[#141416] bg-grid py-16 text-center reveal">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <h2 className="text-3xl font-bold mb-4">Ready to grow your business?</h2>
         <p className="text-[var(--muted)] max-w-2xl mx-auto mb-8">Your website and digital presence are often the first impression potential customers have. Find out what's working, what's holding you back and where you could improve.</p>
@@ -119,9 +146,9 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-[#141416] py-16 text-center reveal">
+      <section className="bg-[#141416] bg-grid py-16 text-center reveal">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <h2 className="text-3xl font-bold mb-4">Is Your Online Presence Working for Your Business?</h2>
+        <h2 className="text-3xl font-bold mb-4">Is your online presence working for your business?</h2>
         <p className="text-[var(--muted)] max-w-2xl mx-auto mb-8">Get a complimentary digital presence assessment. No obligation.</p>
         <Link to="/assessment" className="btn-primary inline-flex items-center gap-2">Get Your Free Digital Assessment <ArrowRight size={18}/></Link>
         </div>

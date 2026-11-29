@@ -14,11 +14,36 @@
 }
 
 html { scroll-behavior: smooth; }
+/* Subtle background texture: faint grid + soft gradient + glowing red intersections — minimal tech feel */
 body {
-  background: var(--bg);
+  background:
+    linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px),
+    radial-gradient(circle, rgba(225,29,72,0.05) 1px, transparent 1px),
+    radial-gradient(circle at 50% 0%, rgba(225,29,72,0.02), transparent 35%),
+    radial-gradient(circle at 100% 100%, rgba(225,29,72,0.015), transparent 35%),
+    var(--bg);
+  background-size: 40px 40px, 40px 40px, 40px 40px, 100% 100%, 100% 100%, 100% 100%;
   color: var(--text);
   font-family: 'Rajdhani', system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
+}
+
+/* Very faint grid — futuristic UI accent */
+.bg-grid {
+  position: relative;
+  overflow: hidden;
+}
+.bg-grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: 40px 40px, 40px 40px, 40px 40px;
+  background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px),
+    radial-gradient(circle, rgba(225,29,72,0.06) 1px, transparent 1px);
+  pointer-events: none;
+  z-index: 0;
 }
 
 h1,h2,h3,h4 { font-family: 'Rajdhani', system-ui, sans-serif; letter-spacing: 0.02em; }
@@ -43,3 +68,20 @@ header.scrolled { background: #0a0a0b; }
 .field-input { width:100%; background:#141416; border:1px solid #2a2a2e; border-radius:8px; padding:.5rem .75rem; color:#f4f4f5; outline:none; font-family:inherit; font-size:1rem; }
 .field-input:focus { border-color:#e11d48; }
 textarea.field-input { resize: vertical; }
+
+/* Very faint grid — futuristic UI accent */
+.bg-grid {
+  position: relative;
+  overflow: hidden;
+}
+.bg-grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: 40px 40px, 40px 40px, 40px 40px;
+  background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px),
+    radial-gradient(circle, rgba(225,29,72,0.06) 1px, transparent 1px);
+  pointer-events: none;
+  z-index: 0;
+}
