@@ -30,16 +30,17 @@ export default function Home() {
 
       gsap.set('.hero-word', { opacity: 0, y: 20 })
       gsap.set('.hero-subtext', { opacity: 0, y: 20 })
+      gsap.set('.logo-b', { filter: 'blur(8px)', scale: 1.15 })
 
       const tl = gsap.timeline({ defaults: { ease: 'power3.out' } })
 
-      tl.to('.logo-a', { opacity: 0, scale: 1.15, duration: 2 }, 0.2)
-      tl.to('.logo-b', { opacity: 1, scale: 1, duration: 2 }, 0.2)
+      tl.to('.logo-a', { opacity: 0, scale: 1.15, filter: 'blur(8px)', duration: 2 }, 0.2)
+      tl.to('.logo-b', { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 2 }, 0.2)
       tl.from('.hero-word', { opacity: 0, y: 20, stagger: 0.04, duration: 0.45 }, 0.5)
       tl.to('.hero-subtext', { opacity: 1, y: 0, duration: 0.5 }, 1)
 
-      gsap.to('.logo-a', { opacity: 1, scale: 1, duration: 2, repeat: -1, yoyo: true, ease: 'power2.inOut', delay: 1.5 })
-      gsap.to('.logo-b', { opacity: 0, scale: 1.15, duration: 2, repeat: -1, yoyo: true, ease: 'power2.inOut', delay: 1.5 })
+      gsap.to('.logo-a', { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 2, repeat: -1, yoyo: true, ease: 'power2.inOut', delay: 1.5 })
+      gsap.to('.logo-b', { opacity: 0, scale: 1.15, filter: 'blur(8px)', duration: 2, repeat: -1, yoyo: true, ease: 'power2.inOut', delay: 1.5 })
 
       gsap.utils.toArray<HTMLElement>('.reveal').forEach((el) => {
         gsap.from(el, { opacity: 0, y: 30, duration: 0.8, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 85%' } })
