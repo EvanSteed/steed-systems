@@ -34,7 +34,7 @@ export default function Contact() {
     setSubmitting(true)
     try {
       await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(form) })
-      setStatus('Thanks! Your enquiry has been received.')
+      setStatus('Thanks! Your enquiry has been emailed to us and we will get back to you shortly.')
       setForm({ name:'', business:'', email:'', phone:'', website:'', services:'', budget:'', desc:'' })
     } catch {
       setStatus('Sorry, something went wrong.')

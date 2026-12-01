@@ -17,7 +17,7 @@ export default function Assessment() {
     if (Object.keys(e).length) return
     try {
       await fetch('/api/assessment', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(form) })
-      setStatus('Thanks! Your assessment request has been received. We will be in touch.')
+      setStatus('Thanks! Your assessment request has been emailed to us and we will get back to you shortly.')
     } catch {
       setStatus('Sorry, something went wrong.')
     }
