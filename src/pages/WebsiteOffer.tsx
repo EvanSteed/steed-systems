@@ -9,7 +9,7 @@ gsap.registerPlugin(ScrollTrigger)
 
 const features = [
   {
-    title: 'Professional Website Design',
+    title: 'Professional website design',
     items: [
       'Modern, professional design tailored to your business',
       'Customised colours, branding and styling',
@@ -19,7 +19,7 @@ const features = [
     ],
   },
   {
-    title: 'Mobile-Friendly Experience',
+    title: 'Mobile-friendly experience',
     items: [
       'Responsive design for mobile, tablet and desktop',
       'Optimised layouts for different screen sizes',
@@ -27,7 +27,7 @@ const features = [
     ],
   },
   {
-    title: 'Essential Business Features',
+    title: 'Essential business features',
     items: [
       'Contact and enquiry form',
       'Click-to-call phone and email links',
@@ -37,7 +37,7 @@ const features = [
     ],
   },
   {
-    title: 'Search Engine Optimisation',
+    title: 'Search engine optimisation',
     items: [
       'Basic on-page SEO configuration',
       'Page titles and meta descriptions',
@@ -47,7 +47,7 @@ const features = [
     ],
   },
   {
-    title: 'Website Launch & Handover',
+    title: 'Website launch & handover',
     items: [
       'Pre-launch testing and quality checks',
       'Broken link and functionality checks',
@@ -88,10 +88,10 @@ export default function WebsiteOffer() {
     <div ref={ref}>
       {/* Introductory offer section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16 text-center reveal">
-        <span className="text-[var(--accent)] font-bold tracking-wide text-sm uppercase inline-block mb-4">
-          Introductory Offer
+        <span className="text-[var(--accent)] font-bold tracking-wide text-sm inline-block mb-4">
+          Introductory offer
         </span>
-        <h1 className="text-5xl sm:text-6xl font-bold mb-6">Small Business Website Launch Package</h1>
+        <h1 className="text-5xl sm:text-6xl font-bold mb-6">Small business website launch package</h1>
         <p className="text-[var(--muted)] text-xl mb-8 max-w-2xl mx-auto">
           A professional online presence without the big-agency price tag.
         </p>
@@ -115,13 +115,13 @@ export default function WebsiteOffer() {
       {/* What's included */}
       <section className="bg-[#141416] bg-grid py-16 reveal">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <h2 className="text-4xl font-bold mb-4 text-center">What's Included</h2>
+          <h2 className="text-4xl font-bold mb-4 text-center">What's included</h2>
           <p className="text-[var(--muted)] text-center mb-12 max-w-2xl mx-auto">
             Everything you need to launch and grow online.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 stagger">
-            {features.map((f) => (
-              <div key={f.title} className="card p-6 text-center offer-card">
+            {features.slice(0, 3).map((f) => (
+              <div key={f.title} className="card p-6 text-center offer-card h-full">
                 <h3 className="text-xl font-semibold mb-4">{f.title}</h3>
                 <ul className="text-[var(--muted)] text-sm space-y-2">
                   {f.items.map((item) => (
@@ -133,6 +133,21 @@ export default function WebsiteOffer() {
                 </ul>
               </div>
             ))}
+            <div className="lg:col-span-3 flex flex-col lg:flex-row items-start lg:items-center justify-center gap-6">
+              {features.slice(3).map((f) => (
+                <div key={f.title} className="card p-6 text-center offer-card h-full flex-1 max-w-md">
+                  <h3 className="text-xl font-semibold mb-4">{f.title}</h3>
+                  <ul className="text-[var(--muted)] text-sm space-y-2">
+                    {f.items.map((item) => (
+                      <li key={item} className="flex items-start gap-2 text-left">
+                        <CheckCircle2 className="mt-0.5 shrink-0 text-[var(--accent)]" size={16} />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -140,7 +155,7 @@ export default function WebsiteOffer() {
       {/* Management options */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16 reveal">
         <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold mb-4">Choose How Your Website Is Managed</h2>
+          <h2 className="text-4xl font-bold mb-4">Choose how your website is managed</h2>
           <p className="text-[var(--muted)] max-w-2xl mx-auto">
             Whether you prefer to manage your own hosting or leave everything in our hands, Steed
             Systems offers flexible options to suit your business.
@@ -155,9 +170,9 @@ export default function WebsiteOffer() {
                 Option 1
               </span>
             </div>
-            <h3 className="text-2xl font-bold mb-2">Customer-Owned Setup</h3>
+            <h3 className="text-2xl font-bold mb-2">Customer-owned setup</h3>
             <div className="text-4xl sm:text-5xl font-bold mb-6">$100<span className="text-lg text-[var(--muted)] font-normal"> one-off</span></div>
-            <h4 className="text-xl font-semibold mb-3">Your Accounts. Your Ownership. Your Control.</h4>
+            <h4 className="text-xl font-semibold mb-3">Your accounts. Your ownership. Your control.</h4>
             <p className="text-[var(--muted)] mb-6">
               Prefer to own and manage your own domain and hosting subscriptions? No problem. You
               purchase your domain name and hosting directly from your preferred providers, retaining
@@ -208,9 +223,9 @@ export default function WebsiteOffer() {
                 Recommended
               </span>
             </div>
-            <h3 className="text-2xl font-bold mb-2">Fully Managed Website Hosting</h3>
+            <h3 className="text-2xl font-bold mb-2">Fully managed website hosting</h3>
             <div className="text-4xl sm:text-5xl font-bold mb-6">$60<span className="text-lg text-[var(--muted)] font-normal"> /month</span></div>
-            <h4 className="text-xl font-semibold mb-3">We Take Care of Everything.</h4>
+            <h4 className="text-xl font-semibold mb-3">We take care of everything.</h4>
             <p className="text-[var(--muted)] mb-6">
               Don't want to worry about domain registrations, hosting accounts, renewals or technical
               configurations? Let Steed Systems take care of it. We'll organise, configure and manage
@@ -260,6 +275,19 @@ export default function WebsiteOffer() {
               management. Additional website development, substantial content changes and new
               functionality are quoted separately.
             </p>
+            <p className="text-[var(--muted)] text-sm italic mt-4">
+              Hosting allowances: standard small-business hosting with shared server resources,
+              SSL certificate, regular backups and security updates. Support boundaries: support is
+              limited to hosting administration and infrastructure — content edits, design changes
+              and new feature development are quoted separately. Response within 2 business days
+              during standard Perth business hours (Mon–Fri, 9am–5pm AWST). No 24/7 emergency
+              support or unlimited change requests.
+            </p>
+            <p className="text-[var(--muted)] text-sm italic mt-4">
+              The $60/month fee is based on low-traffic small-business hosting. If your website
+              requires more extensive hosting resources, higher traffic or specialised infrastructure,
+              a different cost will apply to the customer.
+            </p>
           </div>
         </div>
       </section>
@@ -267,14 +295,14 @@ export default function WebsiteOffer() {
       {/* Pricing summary */}
       <section className="bg-[#141416] bg-grid py-16 reveal">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <h2 className="text-4xl font-bold mb-8 text-center">Pricing Summary</h2>
+          <h2 className="text-4xl font-bold mb-8 text-center">Pricing summary</h2>
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse">
               <thead>
                 <tr className="border-b border-[#2a2a2e]">
                   <th className="pb-4 text-[var(--text)] font-bold text-sm uppercase tracking-wider"></th>
-                  <th className="pb-4 text-[var(--text)] font-bold text-sm uppercase tracking-wider">Customer-Owned</th>
-                  <th className="pb-4 text-[var(--text)] font-bold text-sm uppercase tracking-wider">Fully Managed</th>
+                  <th className="pb-4 text-[var(--text)] font-bold text-sm uppercase tracking-wider">Customer-owned</th>
+                  <th className="pb-4 text-[var(--text)] font-bold text-sm uppercase tracking-wider">Fully managed</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-[#2a2a2e]">
@@ -320,10 +348,10 @@ export default function WebsiteOffer() {
             to="/contact?package=website-launch&option=fully-managed"
             className="btn-primary inline-flex items-center gap-2"
           >
-            Get Started &ndash; $500 Website <ArrowRight size={18} />
+            Get Started &ndash; $500 website <ArrowRight size={18} />
           </Link>
           <Link to="/contact" className="btn-secondary inline-flex items-center gap-2">
-            Discuss Your Website <ArrowRight size={18} />
+            Discuss your website <ArrowRight size={18} />
           </Link>
         </div>
         <p className="text-[var(--muted)] text-sm mt-6 max-w-xl mx-auto">

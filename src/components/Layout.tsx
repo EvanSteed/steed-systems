@@ -9,7 +9,7 @@ gsap.registerPlugin(ScrollTrigger)
 export function Layout() {
   const [open, setOpen] = React.useState(false)
   const loc = useLocation()
-  const headerRef = React.useRef<HTMLElement>(null)
+  const headerRef = React.useRef<HTMLDivElement>(null)
   React.useEffect(() => {
     const h = headerRef.current
     if (!h) return
@@ -24,7 +24,7 @@ export function Layout() {
   }, [])
   const nav = [
     { to: '/services', label: 'Services' },
-    { to: '/website-offer', label: 'Website Offer' },
+    { to: '/website-offer', label: 'Get Online' },
     { to: '/about', label: 'About' },
     { to: '/contact', label: 'Contact' },
   ]
@@ -37,7 +37,7 @@ export function Layout() {
           </Link>
           <nav className="hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2">
             {nav.map(n => (
-              <Link key={n.to} to={n.to} className={`text-base font-bold tracking-wide transition-colors ${loc.pathname===n.to?'text-red-400':'text-zinc-200 hover:text-white'}`}>{n.label}</Link>
+              <Link key={n.to} to={n.to} className={`text-lg font-bold tracking-wide transition-colors ${loc.pathname===n.to?'text-red-400':'text-zinc-200 hover:text-white'}`}>{n.label}</Link>
             ))}
           </nav>
           <div className="hidden md:block z-10">
