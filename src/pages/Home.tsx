@@ -83,7 +83,7 @@ export default function Home() {
   return (
     <div ref={ref}>
       <section className="relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-24 sm:py-8 text-center">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-4 text-center">
           <h1 className="text-6xl sm:text-7xl leading-tight mb-6 font-bold hero-heading">It's time to update your business.</h1>
           <h2 className="text-5xl sm:text-6xl font-bold mb-4">Your business deserves a better digital presence</h2>
           <div className="relative mx-auto mb-6 w-40 h-40">
