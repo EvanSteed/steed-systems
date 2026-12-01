@@ -4,6 +4,20 @@ export default function Contact() {
   const [status, setStatus] = React.useState<string|null>(null)
   const [submitting, setSubmitting] = React.useState(false)
   const [errors, setErrors] = React.useState<Record<string,string>>({})
+
+  React.useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const pkg = params.get('package')
+    const option = params.get('option')
+    if (pkg === 'website-launch') {
+      setForm((prev) => ({
+        ...prev,
+        services: 'Small Business Website Launch Package ($500)',
+        desc: `Interested in the Small Business Website Launch Package.\nManagement option: ${option === 'fully-managed' ? 'Fully Managed ($60/month)' : 'Customer-Owned ($100 one-off setup)'}\n\nPlease get in touch to discuss next steps.`,
+      }))
+    }
+  }, [])
+
   const validate = () => {
     const e: Record<string,string> = {}
     if (!form.name.trim()) e.name='Required'

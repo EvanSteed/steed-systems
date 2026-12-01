@@ -24,6 +24,7 @@ export function Layout() {
   }, [])
   const nav = [
     { to: '/services', label: 'Services' },
+    { to: '/website-offer', label: 'Website Offer' },
     { to: '/about', label: 'About' },
     { to: '/contact', label: 'Contact' },
   ]
