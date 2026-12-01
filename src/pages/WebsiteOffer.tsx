@@ -87,11 +87,11 @@ export default function WebsiteOffer() {
   return (
     <div ref={ref}>
       {/* Introductory offer section */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16 text-center reveal">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-24 sm:py-8 text-center reveal">
         <span className="text-[var(--accent)] font-bold tracking-wide text-sm inline-block mb-4">
           Introductory offer
         </span>
-        <h1 className="text-5xl sm:text-6xl font-bold mb-6">Small business website launch package</h1>
+        <h1 className="text-5xl sm:text-6xl font-bold mb-6 mt-10">Small business website launch package</h1>
         <p className="text-[var(--muted)] text-xl mb-8 max-w-2xl mx-auto">
           A professional online presence without the big-agency price tag.
         </p>
