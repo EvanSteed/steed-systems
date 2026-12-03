@@ -11,6 +11,9 @@ export function Layout() {
   const loc = useLocation()
   const headerRef = React.useRef<HTMLDivElement>(null)
   React.useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [loc.pathname])
+  React.useEffect(() => {
     const h = headerRef.current
     if (!h) return
     const st = ScrollTrigger.create({
@@ -58,7 +61,6 @@ export function Layout() {
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-6 text-sm text-zinc-400">
           <div>
             <div className="font-bold text-white text-lg mb-2">STEED SYSTEMS</div>
-            <p>Digital solutions built for business. Melville, Perth WA.</p>
           </div>
           <div className="flex gap-6">
             {nav.map(n=><Link key={n.to} to={n.to} className="hover:text-white">{n.label}</Link>)}

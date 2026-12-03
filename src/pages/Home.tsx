@@ -90,7 +90,7 @@ export default function Home() {
             <img src="/logo.png" className="logo-a absolute inset-0 w-full h-full object-contain" alt="" />
             <img src="/logo2.png" className="logo-b absolute inset-0 w-full h-full object-contain opacity-0" alt="" />
           </div>
-          <p className="text-[var(--muted)] text-xl mb-4 max-w-2xl mx-auto hero-subtext">We take care of the digital side of your business, helping you improve visibility, streamline operations and create better customer experiences.</p>
+          <p className="text-[var(--muted)] text-xl mb-4 max-w-2xl mx-auto hero-subtext">I take care of the digital side of your business, helping you improve visibility, streamline operations and create better customer experiences.</p>
         </div>
       </section>
 
@@ -159,7 +159,7 @@ export default function Home() {
         <div className="grid sm:grid-cols-2 gap-4 stagger">
           {[
             ['How long does a website take?','Typically 2-4 weeks depending on scope and content.'],
-            ['Do I need to provide content?','We can work with your content or help create it.'],
+            ['Do I need to provide content?','I can work with your content or help create it.'],
             ['Is the assessment really free?','Yes, complimentary with no obligation.'],
             ['What does the assessment include?','A review of design, mobile, SEO, Google Business Profile and enquiry paths.'],
             ['Do you offer ongoing support?','Yes, through tailored monthly arrangements.'],

@@ -100,9 +100,7 @@ export default function WebsiteOffer() {
           <span className="text-[var(--muted)]">one-off</span>
         </div>
         <p className="text-[var(--muted)] mt-6 max-w-2xl mx-auto">
-          Your business deserves a professional online presence. Steed Systems helps small businesses
-          establish a modern, functional website that builds credibility, showcases their services and
-          makes it easier for potential customers to get in touch.
+          Establish a modern, functional website that builds credibility, showcases your services and makes it easier for potential customers to get in touch.
         </p>
         <Link
           to="/contact?package=website-launch&option=fully-managed"
@@ -157,7 +155,7 @@ export default function WebsiteOffer() {
         <div className="text-center mb-12">
           <h2 className="text-4xl font-bold mb-4">Choose how your website is managed</h2>
           <p className="text-[var(--muted)] max-w-2xl mx-auto">
-            Whether you prefer to manage your own hosting or leave everything in our hands, Steed
+            Whether you prefer to manage your own hosting or leave everything in my hands, Steed
             Systems offers flexible options to suit your business.
           </p>
         </div>
@@ -225,10 +223,10 @@ export default function WebsiteOffer() {
             </div>
             <h3 className="text-2xl font-bold mb-2">Fully managed website hosting</h3>
             <div className="text-4xl sm:text-5xl font-bold mb-6">$60<span className="text-lg text-[var(--muted)] font-normal"> /month</span></div>
-            <h4 className="text-xl font-semibold mb-3">We take care of everything.</h4>
+            <h4 className="text-xl font-semibold mb-3">I take care of everything.</h4>
             <p className="text-[var(--muted)] mb-6">
               Don't want to worry about domain registrations, hosting accounts, renewals or technical
-              configurations? Let Steed Systems take care of it. We'll organise, configure and manage
+              configurations? Let Steed Systems take care of it. I'll organise, configure and manage
               the infrastructure required to keep your website online.
             </p>
             <h5 className="text-base font-semibold mb-3">What's included:</h5>
@@ -355,7 +353,7 @@ export default function WebsiteOffer() {
           </Link>
         </div>
         <p className="text-[var(--muted)] text-sm mt-6 max-w-xl mx-auto">
-          Not sure which option is right for you? Get in touch and we'll help you decide.
+          Not sure which option is right for you? Get in touch and I'll help you decide.
         </p>
       </section>
     </div>
